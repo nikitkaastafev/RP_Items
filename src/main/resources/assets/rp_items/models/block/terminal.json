@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "rp_items:block/terminal_top",
+    "front": "rp_items:block/terminal_front",
+    "side": "rp_items:block/terminal_side"
+  }
+}

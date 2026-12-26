@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=north,lamp=gray": {
+      "model": "rp_items:block/ticket_validator"
+    },
+    "facing=north,lamp=green": {
+      "model": "rp_items:block/ticket_validator_green"
+    },
+    "facing=north,lamp=red": {
+      "model": "rp_items:block/ticket_validator_red"
+    },
+    "facing=east,lamp=gray": {
+      "model": "rp_items:block/ticket_validator",
+      "y": 90
+    },
+    "facing=east,lamp=green": {
+      "model": "rp_items:block/ticket_validator_green",
+      "y": 90
+    },
+    "facing=east,lamp=red": {
+      "model": "rp_items:block/ticket_validator_red",
+      "y": 90
+    },
+    "facing=south,lamp=gray": {
+      "model": "rp_items:block/ticket_validator",
+      "y": 180
+    },
+    "facing=south,lamp=green": {
+      "model": "rp_items:block/ticket_validator_green",
+      "y": 180
+    },
+    "facing=south,lamp=red": {
+      "model": "rp_items:block/ticket_validator_red",
+      "y": 180
+    },
+    "facing=west,lamp=gray": {
+      "model": "rp_items:block/ticket_validator",
+      "y": 270
+    },
+    "facing=west,lamp=green": {
+      "model": "rp_items:block/ticket_validator_green",
+      "y": 270
+    },
+    "facing=west,lamp=red": {
+      "model": "rp_items:block/ticket_validator_red",
+      "y": 270
+    }
+  }
+}

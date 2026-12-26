@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "rp_items:metro_ticket"
+    },
+    "title": {
+      "text": "RP-Items"
+    },
+    "description": {
+      "text": "Городской транспорт"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "auto"
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "WCW",
+    "IRI"
+  ],
+  "key": {
+    "P": {
+      "item": "rp_items:plastic"
+    },
+    "S": {
+      "item": "rp_items:screen"
+    },
+    "W": {
+      "item": "rp_items:wire"
+    },
+    "C": {
+      "item": "rp_items:terminal_core"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "rp_items:terminal",
+    "count": 1
+  }
+}

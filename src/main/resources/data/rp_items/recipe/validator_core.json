@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rp_items:microchip"
+    },
+    {
+      "item": "rp_items:wire"
+    },
+    {
+      "item": "rp_items:wire"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    }
+  ],
+  "result": {
+    "id": "rp_items:validator_core",
+    "count": 1
+  }
+}

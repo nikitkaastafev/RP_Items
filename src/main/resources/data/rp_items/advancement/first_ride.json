@@ -1,0 +1,28 @@
+{
+  "parent": "rp_items:root",
+  "display": {
+    "icon": {
+      "id": "rp_items:metro_ticket"
+    },
+    "title": {
+      "text": "Приятной поездки! <3"
+    },
+    "description": {
+      "text": "Впервые воспользуйтесь билетом на валидаторе"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "used_ticket": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "used_ticket"
+    ]
+  ]
+}

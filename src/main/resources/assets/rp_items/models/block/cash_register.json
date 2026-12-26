@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "rp_items:block/cash_register_top",
+    "front": "rp_items:block/cash_register_front",
+    "side": "rp_items:block/cash_register_side"
+  }
+}

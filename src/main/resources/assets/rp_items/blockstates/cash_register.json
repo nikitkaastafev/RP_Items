@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "rp_items:block/cash_register"
+    },
+    "facing=east": {
+      "model": "rp_items:block/cash_register",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "rp_items:block/cash_register",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "rp_items:block/cash_register",
+      "y": 270
+    }
+  }
+}

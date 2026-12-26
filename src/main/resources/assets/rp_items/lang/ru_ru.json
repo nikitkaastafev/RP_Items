@@ -1,0 +1,15 @@
+{
+  "item.rp_items.metro_ticket": "Билет Метро",
+  "block.rp_items.ticket_validator": "Валидатор билетов",
+  "block.rp_items.terminal": "Терминал",
+  "block.rp_items.cash_register": "Касса",
+  "tooltip.rp_items.used": "Использован",
+  "itemGroup.rp_items": "RP-Items",
+  "item.rp_items.wire": "Провод",
+  "item.rp_items.plastic": "Пластик",
+  "item.rp_items.microchip": "Микросхема",
+  "item.rp_items.screen": "Экранчик",
+  "item.rp_items.validator_core": "Сердечник валидатора",
+  "item.rp_items.register_core": "Сердечник кассы",
+  "item.rp_items.terminal_core": "Сердечник терминала"
+}

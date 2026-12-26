@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "WCW",
+    "III"
+  ],
+  "key": {
+    "P": {
+      "item": "rp_items:plastic"
+    },
+    "S": {
+      "item": "rp_items:screen"
+    },
+    "W": {
+      "item": "rp_items:wire"
+    },
+    "C": {
+      "item": "rp_items:validator_core"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "rp_items:ticket_validator",
+    "count": 1
+  }
+}

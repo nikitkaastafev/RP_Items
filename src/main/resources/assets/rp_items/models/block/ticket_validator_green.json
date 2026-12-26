@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "rp_items:block/ticket_validator_top",
+    "front": "rp_items:block/ticket_validator_front_green",
+    "side": "rp_items:block/ticket_validator_side"
+  }
+}
